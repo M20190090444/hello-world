@@ -1,18 +1,409 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="pt-BR">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <title>my-first-website</title>
-  <LINK href="styles.css" rel="stylesheet" type="text/css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurea 31 — O clube para a mulher que quer uma vida dourada</title>
+  <meta name="description" content="Aurea 31: clube de assinatura mensal para mulheres. Organize sua vida de dentro para fora — da espiritualidade à empresa, do lar ao propósito — com método, fé e leveza.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" id="octocat" alt="octocat-gif" />
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">&#10022; AUREA 31 &#10022;</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#pilares">Pilares</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#planos">Planos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#cta-final" class="nav-cta">Assinar agora</a></li>
+      </ul>
+    </div>
+  </nav>
 
-<!-- Change this code here by copy and pasting your template on line 15 -->
-<p>Welcome to your first GitHub Pages website!</p>
+  <!-- 1. HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-texture"></div>
+    <div class="container hero-content">
+      <div class="hero-spiral" aria-hidden="true">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <path d="M100,100 C100,72 122,50 150,50 C178,50 200,72 200,100 C200,155 155,200 100,200 C28,200 -30,142 -30,70 C-30,-19 28,-80 100,-80" fill="none" stroke="#D4B870" stroke-width="0.8" opacity="0.3"/>
+        </svg>
+      </div>
+      <p class="hero-badge fade-in">Clube de Assinatura</p>
+      <h1 class="hero-title fade-in">&#10022; AUREA 31 &#10022;</h1>
+      <p class="hero-subtitle fade-in-delay-1">O clube de assinatura para a mulher que quer uma vida dourada — organizada, com propósito, fé e leveza.</p>
+      <p class="hero-verse fade-in-delay-2"><em>"Mulher virtuosa, quem a achará? O seu valor muito excede ao de rubis."</em> — Provérbios 31:10</p>
+      <a href="#planos" class="btn btn-primary fade-in-delay-3">Quero minha vida dourada</a>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
 
+  <!-- 2. DOR / IDENTIFICAÇÃO -->
+  <section class="section section-pain" id="identificacao">
+    <div class="container">
+      <div class="pain-content reveal">
+        <h2 class="section-label">Você se reconhece aqui?</h2>
+        <div class="pain-text">
+          <p>Você é a mulher que faz tudo — cuida da casa, trabalha, estuda, serve, ama.</p>
+          <p>Mas no fim do dia, aquela sensação de que <strong>falta algo</strong> ainda está lá.</p>
+          <p>Não é falta de esforço. É falta de <strong>sistema</strong>. É falta de <strong>propósito</strong> nos seus dias.</p>
+          <p>É falta de um espaço que entenda a sua <strong>vida INTEIRA</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SOLUÇÃO -->
+  <section class="section section-solution" id="solucao">
+    <div class="container">
+      <div class="solution-content reveal">
+        <h2 class="section-label">O que é o Aurea 31</h2>
+        <div class="solution-text">
+          <p>O <strong>Aurea 31</strong> é o espaço onde você aprende a organizar sua vida de dentro para fora: da oração à empresa, do lar ao sonho — com <strong>método, fé e leveza</strong>.</p>
+          <p>Porque você não é só uma coisa. Você é a mulher de Provérbios 31.<br>E ela merece uma <strong>vida dourada</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. OS 6 PILARES -->
+  <section class="section section-pillars" id="pilares">
+    <div class="container">
+      <h2 class="section-title reveal">Os 6 Pilares</h2>
+      <p class="section-subtitle reveal">Uma jornada completa para todas as áreas da sua vida</p>
+      <div class="pillars-grid">
+        <div class="pillar-card reveal">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 4C24 4 20 12 20 20C20 28 24 32 24 32C24 32 28 28 28 20C28 12 24 4 24 4Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 16C12 16 18 18 22 24C26 30 26 38 26 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M36 16C36 16 30 18 26 24C22 30 22 38 22 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M24 32V44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="pillar-name">Espiritualidade</h3>
+          <p class="pillar-desc">Devocional, oração, leitura bíblica e ser como Jesus no cotidiano</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M24 6V14M24 34V42M6 24H14M34 24H42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="pillar-name">Planejamento</h3>
+          <p class="pillar-desc">Ikigai, metas, quadro dos sonhos e visão de vida com propósito</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1.5"/><path d="M24 12V24L32 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="pillar-name">Produtividade</h3>
+          <p class="pillar-desc">Rotina, Time Blocking, Pomodoro, Flow e criação de hábitos</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="12" width="36" height="28" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M6 20H42" stroke="currentColor" stroke-width="1.5"/><path d="M16 8V16M32 8V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M14 28L20 34L34 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="pillar-name">Empreendedorismo</h3>
+          <p class="pillar-desc">Negócio, branding, marketing, finanças e gestão com propósito</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 40V18L24 6L40 18V40H30V28H18V40H8Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="pillar-name">Lar</h3>
+          <p class="pillar-desc">Rotina doméstica, organização, limpeza e nutrição do lar</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 6H36C37.1 6 38 6.9 38 8V40C38 41.1 37.1 42 36 42H12C10.9 42 10 41.1 10 40V10C10 7.8 8.2 6 6 6H8Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 18H32M16 26H32M16 34H26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="pillar-name">Estudos</h3>
+          <p class="pillar-desc">Cornell, Feynman, Flow para estudos e vida acadêmica</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. O QUE VOCÊ RECEBE -->
+  <section class="section section-benefits" id="beneficios">
+    <div class="container">
+      <h2 class="section-title reveal">O que você recebe</h2>
+      <p class="section-subtitle reveal">Tudo que você precisa para transformar sua vida, em um só lugar</p>
+      <div class="benefits-list">
+        <div class="benefit-item reveal">
+          <span class="benefit-icon">&#10022;</span>
+          <div>
+            <h4>Aulas gravadas em 6 módulos completos</h4>
+            <p>49 aulas com aproximadamente 25 horas de conteúdo</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <span class="benefit-icon">&#10022;</span>
+          <div>
+            <h4>Aulas ao vivo mensais</h4>
+            <p>Práticas e interativas para aprofundar seu aprendizado</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <span class="benefit-icon">&#10022;</span>
+          <div>
+            <h4>Planejamento sazonal trimestral</h4>
+            <p>Aulas especiais para verão, outono, inverno e primavera</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <span class="benefit-icon">&#10022;</span>
+          <div>
+            <h4>Materiais complementares</h4>
+            <p>PDFs, templates, planilhas e checklists exclusivos</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <span class="benefit-icon">&#10022;</span>
+          <div>
+            <h4>Comunidade exclusiva</h4>
+            <p>Mulheres que caminham juntas, se apoiam e crescem</p>
+          </div>
+        </div>
+        <div class="benefit-item reveal">
+          <span class="benefit-icon">&#10022;</span>
+          <div>
+            <h4>Novo conteúdo todo mês</h4>
+            <p>O Aurea 31 está sempre evoluindo — assim como você</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PLANOS E PREÇOS -->
+  <section class="section section-pricing" id="planos">
+    <div class="container">
+      <h2 class="section-title reveal">Escolha seu plano</h2>
+      <p class="section-subtitle reveal">Invista na mulher que você quer se tornar</p>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-plan-name">Mensal</h3>
+            <div class="pricing-price">
+              <span class="pricing-currency">R$</span>
+              <span class="pricing-amount">37</span>
+              <span class="pricing-cents">,90</span>
+              <span class="pricing-period">/mês</span>
+            </div>
+          </div>
+          <p class="pricing-detail">Flexibilidade total</p>
+          <a href="#" class="btn btn-outline">Assinar agora</a>
+        </div>
+        <div class="pricing-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-plan-name">Trimestral</h3>
+            <div class="pricing-price">
+              <span class="pricing-currency">R$</span>
+              <span class="pricing-amount">97</span>
+              <span class="pricing-cents">,00</span>
+              <span class="pricing-period">/trimestre</span>
+            </div>
+          </div>
+          <p class="pricing-detail">Economia de R$16,70</p>
+          <a href="#" class="btn btn-outline">Assinar agora</a>
+        </div>
+        <div class="pricing-card pricing-card--popular reveal">
+          <div class="pricing-badge">&#10022; MAIS POPULAR</div>
+          <div class="pricing-header">
+            <h3 class="pricing-plan-name">Semestral</h3>
+            <div class="pricing-price">
+              <span class="pricing-currency">R$</span>
+              <span class="pricing-amount">177</span>
+              <span class="pricing-cents">,00</span>
+              <span class="pricing-period">/semestre</span>
+            </div>
+          </div>
+          <p class="pricing-detail">Economia de R$50,40</p>
+          <a href="#" class="btn btn-primary">Quero minha vida dourada</a>
+        </div>
+        <div class="pricing-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-plan-name">Anual</h3>
+            <div class="pricing-price">
+              <span class="pricing-currency">R$</span>
+              <span class="pricing-amount">297</span>
+              <span class="pricing-cents">,00</span>
+              <span class="pricing-period">/ano</span>
+            </div>
+          </div>
+          <p class="pricing-detail">Melhor valor — economia de R$157,80</p>
+          <a href="#" class="btn btn-outline">Assinar agora</a>
+        </div>
+      </div>
+      <p class="pricing-founders reveal">Membros Fundadores: vagas limitadas com condições especiais. Garanta agora.</p>
+    </div>
+  </section>
+
+  <!-- 7. SOBRE A REBEKA -->
+  <section class="section section-about" id="sobre">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-photo">
+          <div class="about-photo-placeholder">
+            <span>Foto da Rebeka</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <h2 class="section-label">Quem criou o Aurea 31</h2>
+          <h3 class="about-name">Rebeka Lourenço</h3>
+          <div class="about-bio">
+            <p>Oi, eu sou a Rebeka Lourenço. Tenho 24 anos, sou engenheira de produção, consultora empresarial, criadora de conteúdo e, acima de tudo, uma mulher que entende o que é querer dar conta de tudo.</p>
+            <p>Venci um câncer aos 20 anos (linfoma de Hodgkin), me casei, construí um negócio — e aprendi na prática que <strong>produtividade sem propósito é só cansaço com outra embalagem</strong>.</p>
+            <p>Por isso criei o Aurea 31. Para que você não precise aprender do jeito difícil. Para que você tenha o método, a comunidade e a fé que eu queria ter tido.</p>
+          </div>
+          <div class="about-credentials">
+            <span class="credential">Engenharia de Produção</span>
+            <span class="credential">Consultora Empresarial</span>
+            <span class="credential">Criadora de Conteúdo</span>
+            <span class="credential">Mentoria "Produtividade com Propósito"</span>
+            <span class="credential">Ebook "Produtividade para Donas de Casa" — 400 vendas no 1&ordm; mês</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. DEPOIMENTOS -->
+  <section class="section section-testimonials" id="depoimentos">
+    <div class="container">
+      <h2 class="section-title reveal">O que dizem nossas membros</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">Finalmente encontrei um lugar que entende que sou mãe, empreendedora E mulher de fé ao mesmo tempo.</p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Ana Carolina</span>
+            <span class="testimonial-location">São Paulo, SP</span>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">O método da Rebeka mudou minha rotina. Hoje me sinto no controle da minha vida pela primeira vez.</p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Juliana Santos</span>
+            <span class="testimonial-location">Belo Horizonte, MG</span>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">Não é mais uma comunidade de produtividade tóxica. Aqui a gente cresce com leveza.</p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Mariana Oliveira</span>
+            <span class="testimonial-location">Recife, PE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ -->
+  <section class="section section-faq" id="faq">
+    <div class="container">
+      <h2 class="section-title reveal">Perguntas frequentes</h2>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>Preciso ser muito religiosa para participar?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Não. O Aurea 31 tem base cristã, mas é para qualquer mulher que queira crescer. Você vem como é.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>Quando terei acesso ao conteúdo?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Imediatamente após a assinatura. Os módulos são liberados progressivamente para você não se sobrecarregar.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>Posso cancelar quando quiser?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Sim. A assinatura mensal pode ser cancelada a qualquer momento.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>Tem comunidade para interagir com outras mulheres?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Você entra em um espaço exclusivo de membros.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>As aulas ficam gravadas?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Sim. Todas as aulas ao vivo ficam disponíveis para rever quando quiser.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CTA FINAL -->
+  <section class="section section-cta-final" id="cta-final">
+    <div class="container">
+      <div class="cta-final-content reveal">
+        <h2 class="cta-final-title">O Aurea 31 foi criado para a mulher que você quer se tornar.</h2>
+        <p class="cta-final-text">A mulher organizada, realizada, presente e em paz consigo mesma.<br>Essa mulher já existe em você. A gente só vai libertá-la juntas.</p>
+        <a href="#planos" class="btn btn-primary btn-large">Quero minha vida dourada &rarr;</a>
+        <p class="cta-final-verse"><em>"Ela é mais preciosa que rubis."</em> — Provérbios 31</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-logo">&#10022; AUREA 31 &#10022;</span>
+          <p class="footer-tagline">O clube para a mulher que quer uma vida dourada.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Redes Sociais</h4>
+          <ul>
+            <li><a href="https://instagram.com/rebekalourenco" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aurea 31 — Rebeka Lourenço. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
